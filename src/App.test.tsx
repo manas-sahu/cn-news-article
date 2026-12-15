@@ -1,3 +1,5 @@
+import { describe, it, expect } from "vitest";
+import type {} from "@testing-library/jest-dom/vitest";
 import { render } from "@testing-library/react";
 import App from "./App";
 
